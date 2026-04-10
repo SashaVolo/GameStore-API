@@ -1,0 +1,29 @@
+GET http://localhost:5295/games
+###
+
+GET http://localhost:5295/genres
+###
+GET http://localhost:5295/games/1
+###
+POST http://localhost:5295/games
+Content-Type: application/json
+
+{
+    "name": "RFGEDGF",
+    "genreId": 1,
+    "price": 59.99,
+    "releaseDate": "2017-03-03"
+}
+
+###
+PUT http://localhost:5295/games/1
+Content-Type: application/json
+
+{
+    "name": "pipka",
+    "genreId": 3,
+    "price": 59.99,
+    "releaseDate": "2017-03-03"
+}
+###
+DELETE http://localhost:5295/games/1
