@@ -16,7 +16,7 @@ A RESTful API built with ASP.NET Core for managing a digital game store. This pr
 
 ## How to Run Locally
 1. Clone the repository:
-   `git clone <your-github-repo-url>`
+   `git clone https://github.com/SashaVolo/GameStore-API.git`
 2. Navigate to the project folder.
 3. Apply database migrations (if required):
    `dotnet ef database update`
